@@ -1,0 +1,74 @@
+{
+  "popsize": 7,
+  "epochs_ode": 18,
+  "epochs_pde": 20,
+  "sparsity_interval": [
+    1e-06,
+    0.01
+  ],
+  "terms_max": {
+    "ODE": 4,
+    "KdV": 4,
+    "Burgers": 4,
+    "Wave": 4,
+    "Laplace": 4
+  },
+  "factors_cfg": {
+    "ODE": {
+      "factors_num": [
+        1,
+        2
+      ],
+      "probas": [
+        0.85,
+        0.15
+      ]
+    },
+    "KdV": {
+      "factors_num": [
+        1,
+        2
+      ],
+      "probas": [
+        0.7,
+        0.3
+      ]
+    },
+    "Burgers": {
+      "factors_num": [
+        1,
+        2
+      ],
+      "probas": [
+        0.7,
+        0.3
+      ]
+    },
+    "Wave": {
+      "factors_num": [
+        1,
+        2
+      ],
+      "probas": [
+        0.85,
+        0.15
+      ]
+    },
+    "Laplace": {
+      "factors_num": [
+        1,
+        2
+      ],
+      "probas": [
+        0.85,
+        0.15
+      ]
+    }
+  },
+  "data_fun_pow": 1,
+  "deriv_fun_pow": 1,
+  "bic_penalty": 0.15,
+  "n_noise_reps": 3,
+  "n_opt_seeds": 3,
+  "n_workers": 10
+}
