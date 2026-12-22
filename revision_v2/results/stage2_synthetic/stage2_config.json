@@ -1,0 +1,50 @@
+{
+  "mode": "FULL",
+  "noise_levels": [
+    0.0,
+    0.005,
+    0.01
+  ],
+  "noise_mode": "heteroscedastic",
+  "n_noise_reps_sindy": 10,
+  "n_esindy_seeds": 10,
+  "esindy_n_bags": 50,
+  "epde_n_noise_reps": 5,
+  "epde_n_opt_seeds": 5,
+  "epde_popsize": 7,
+  "epde_epochs_ode": 30,
+  "epde_epochs_pde": 35,
+  "epde_workers": 10,
+  "sindy_threshold": 0.05,
+  "wsindy_threshold": 0.05,
+  "boundary_crop_1d": 12,
+  "boundary_crop_2d": 10,
+  "diff_params": {
+    "Gradient": {
+      "backend": "np.gradient (FD2, edge_order=2, unsmoothed)",
+      "edge_order": 2
+    },
+    "Gaussian_FD": {
+      "backend": "EPDE.GaussianSmoother + EPDE.AdaptiveFiniteDeriv",
+      "sigma": 1.0
+    },
+    "Polynomial": {
+      "backend": "Vectorized Chebyshev/SavGol (verified <1e-10 vs EPDE.PolynomialDeriv)",
+      "window": 9,
+      "poly_order": 4
+    },
+    "Spectral": {
+      "backend": "EPDE.SpectralDeriv (FFT+Butterworth)",
+      "cutoff_frac": 0.35,
+      "steepness": 4
+    },
+    "Inverse": {
+      "backend": "Dimensionless Tikhonov Volterra integral inversion",
+      "alpha_norm": 1e-07
+    },
+    "Total_var": {
+      "backend": "Dimensionless Chartrand TVR (derivative trend_filtered order=0)",
+      "alpha_norm": 0.0001
+    }
+  }
+}

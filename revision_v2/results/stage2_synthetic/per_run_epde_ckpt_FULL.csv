@@ -1,0 +1,953 @@
+equation,framework,method,noise_kappa,noise_rep,opt_seed,status,selected_eq,shd,exact_recovery,coeff_l2_unit,coeff_rel_rhs,n_est_terms
+ODE,EPDE,Oracle,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.0,0,1,OK,"-2.941637665227361 * u{power: 1.0} + -0.0907122063714066 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.07909507342287703,0.08527839172972075,2
+ODE,EPDE,Oracle,0.0,0,1,OK,"-2.9447998928710857 * u{power: 1.0} + -0.0907463495268594 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.07907124308578246,0.08504574141386792,2
+ODE,EPDE,Oracle,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.0,0,4,OK,"-2.9447998928710857 * u{power: 1.0} + -0.7990462136962659 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07907124308578246,0.08504574141386792,2
+ODE,EPDE,Gradient,0.0,0,4,OK,"-2.941637665227361 * u{power: 1.0} + -0.7990120705408131 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07909507342287703,0.08527839172972075,2
+ODE,EPDE,Gaussian_FD,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.0,0,1,OK,"-2.936901376562548 * u{power: 1.0} + -0.09066101502053577 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.07913337189274339,0.0856497672148744,2
+ODE,EPDE,Polynomial,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.0,0,4,OK,"-2.936901376562548 * u{power: 1.0} + -0.7989608791899423 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07913337189274339,0.0856497672148744,2
+ODE,EPDE,Polynomial,0.0,0,1,OK,"-2.9447884875602246 * u{power: 1.0} + -0.09074609004249562 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.0790713265419322,0.08504655835212498,2
+ODE,EPDE,Oracle,0.0,0,2,OK,"0.011430478734655214 * d^2u/dx0^2{power: 1.0} + 0.0003751507911360732 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015446931510376577)}}",3.0,0,1.4116634469188443,29.078268026861828,2
+ODE,EPDE,Gradient,0.0,0,2,OK,"0.046277228902263746 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.2680575162345965 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0022125953896206182)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Polynomial,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.0,0,4,OK,"-2.9447884875602246 * u{power: 1.0} + -0.7990459542119022 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.0790713265419322,0.08504655835212498,2
+ODE,EPDE,Spectral,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.0,0,4,OK,"0.006536822441908417 * d^2u/dx0^2{power: 1.0} + 0.14976943276804908 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",3.0,0,1.4127557105949402,50.82687091179951,2
+ODE,EPDE,Polynomial,0.0,0,2,OK,"0.046234268518876846 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.2737766143270986 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.014834457567771018)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Inverse,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.0,0,2,OK,"-0.11241647890487746 * d^2u/dx0^2{power: 1.0} + -0.30844855923198367 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.43058342187085324 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0022125953896206182)}}",4.0,0,1.3890883256531072,3.119545422689511,3
+ODE,EPDE,Inverse,0.0,0,4,OK,"-1.1328968911107837 * du/dx0{power: 1.0} * u{power: 1.0} + 0.2588549371349033 * u{power: 2.0} + -0.3777337506370205 * u{power: 1.0} + -0.10845832655856871 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",2.0,0,1.1982100064716494,1.031734510473218,3
+ODE,EPDE,Gaussian_FD,0.0,0,2,OK,"0.0463297656601445 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.20015966772670266 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.047178996735933176)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Total_var,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.0,0,1,OK,"-2.730280625104225 * u{power: 1.0} + -0.05490143265315967 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.08413584950103382,0.12216373013029079,2
+ODE,EPDE,Total_var,0.0,0,4,OK,"-2.730280625104225 * u{power: 1.0} + -0.7632012968225662 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.08413584950103382,0.12216373013029079,2
+ODE,EPDE,Total_var,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.005,0,1,OK,"-2.9426057772734526 * u{power: 1.0} + -0.08845754816574745 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.07908763024252895,0.08520585817797097,2
+ODE,EPDE,Oracle,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.005,0,4,OK,"-2.9426057772734526 * u{power: 1.0} + -0.8005407642053292 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07908763024252895,0.08520585817797097,2
+ODE,EPDE,Gradient,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.005,0,2,OK,"-0.2351760263573334 * u{power: 2.0} + 0.025356675134280846 * d^2u/dx0^2{power: 1.0} + 0.15407951858890187 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0022125953896206182)}}",2.0,0,1.554774652977551,13.720502925512223,3
+ODE,EPDE,Gradient,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.005,0,4,OK,"-2.963729402391018 * u{power: 1.0} + -0.20535261963999574 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07895732723059148,0.0839149364047913,2
+ODE,EPDE,Oracle,0.005,0,2,OK,"0.04756822021818914 * d^2u/dx0^2{power: 1.0} + -0.26653751272183057 * u{power: 2.0} + -0.08490247802329542 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0032960704504558453)}}",2.0,0,1.5676979343068806,7.545881101146056,3
+ODE,EPDE,Gaussian_FD,0.005,0,2,OK,"0.036224859113028744 * d^2u/dx0^2{power: 1.0} + 0.1369865142646189 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.005830771690969649)}}",3.0,0,1.4061207700201916,9.224363416050597,2
+ODE,EPDE,Gaussian_FD,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.005,0,4,OK,"-2.951337643805706 * u{power: 1.0} + -0.4128264893092538 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.0790263606389634,0.08460408397109997,2
+ODE,EPDE,Polynomial,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.005,0,2,OK,"-0.22015005521881378 * u{power: 1.0} + -0.06409246392910747 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",1.0,0,1.1997483873323493,,2
+ODE,EPDE,Polynomial,0.005,0,4,OK,"-2.9726932918996303 * u{power: 1.0} + -0.18765338325652836 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07892028580586623,0.0835393981352424,2
+ODE,EPDE,Spectral,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.005,0,2,OK,"0.009508290238918776 * d^2u/dx0^2{power: 1.0} + 0.02733449213512108 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.1064031978469565 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010569443926452407)}}",4.0,0,1.4120925624710416,34.95033961264569,3
+ODE,EPDE,Inverse,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.005,0,4,OK,"-2.8933478728710407 * u{power: 1.0} + -0.40805348160062704 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07963577532106296,0.09028670118351992,2
+ODE,EPDE,Inverse,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.0,0,2,OK,"0.034221682636918806 * d^2u/dx0^2{power: 1.0} + 0.10545065348484822 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0022125953896206182)}}",3.0,0,1.406568964483395,9.758142075913577,2
+ODE,EPDE,Total_var,0.0,0,2,OK,"0.039004388454846446 * d^2u/dx0^2{power: 1.0} + 0.051868377696152476 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.4054987987972893,8.575035198597407,2
+ODE,EPDE,Inverse,0.005,0,2,OK,"-0.11268609820053507 * d^2u/dx0^2{power: 1.0} + -0.30924020849579964 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.4301070649103157 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0022125953896206182)}}",4.0,0,1.3890282806255916,3.1128492317123113,3
+ODE,EPDE,Inverse,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.005,0,4,OK,"-1.1314193281930178 * du/dx0{power: 1.0} * u{power: 1.0} + 0.258196762968252 * u{power: 2.0} + -0.3775562375689797 * u{power: 1.0} + -0.10907298018674175 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",2.0,0,1.197793720020665,1.031407449921938,3
+ODE,EPDE,Total_var,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.005,0,1,OK,"-2.7325433604429543 * u{power: 1.0} + -0.045703629627564114 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.08404326815127301,0.12161354463724026,2
+ODE,EPDE,Total_var,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.005,0,4,OK,"-2.7325433604429543 * u{power: 1.0} + -0.7577868456671458 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.08404326815127301,0.12161354463724026,2
+ODE,EPDE,Oracle,0.005,1,1,OK,"-0.24945237435197037 * du/dx0{power: 1.0} + -3.0001530502343683 * u{power: 1.0} + -1.055268939289864 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.000273837683409589)}}",0.0,1,0.00017636172050231202,0.0001888822219033727,3
+ODE,EPDE,Oracle,0.005,1,2,OK,"-0.0966031316030377 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.04313527775854091 * du/dx0{power: 1.0} + 0.009332617403794189 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008941441150591237)}}",4.0,0,1.3573422260992913,,3
+ODE,EPDE,Oracle,0.005,1,3,OK,"-0.22021652767500893 * u{power: 1.0} + -0.01952276576354081 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.199700475236512,,2
+ODE,EPDE,Gradient,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.005,1,1,OK,"0.01611856817915034 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.012764754512578769 * d^2u/dx0^2{power: 1.0} + 0.1153042271862735 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4113655185305571,26.042575611199815,3
+ODE,EPDE,Gradient,0.005,1,2,OK,"0.005797593087317025 * d^2u/dx0^2{power: 1.0} + 0.042519622936576316 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + -0.029342061973888556 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.3385231939811146 * u{power: 2.0} + -0.1495848606471974 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00021925085357308904)}}",4.0,0,1.613389023740421,60.81745198352171,5
+ODE,EPDE,Gradient,0.005,1,3,OK,"-0.21969426160011052 * u{power: 1.0} + -0.017989180637922153 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.2000769245547465,,2
+ODE,EPDE,Gaussian_FD,0.005,1,2,OK,"0.03371025023366124 * d^2u/dx0^2{power: 1.0} + 0.10027265042330462 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008941441150591237)}}",3.0,0,1.4066833854094931,9.904643711487068,2
+ODE,EPDE,Gradient,0.005,1,4,OK,"-0.21969426160011052 * u{power: 1.0} + -0.07489392914873624 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01271934517167019)}}",1.0,0,1.2000769245547465,,2
+ODE,EPDE,Gaussian_FD,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.005,1,1,OK,"0.034218162234777284 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.022617200444791728 * d^2u/dx0^2{power: 1.0} + 0.11590378914760972 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4091642079653501,14.721140939573822,3
+ODE,EPDE,Gaussian_FD,0.005,1,3,OK,"-0.21917636231002996 * u{power: 1.0} + -0.011950079160810565 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.029612709752810752)}}",1.0,0,1.2004502482307828,,2
+ODE,EPDE,Polynomial,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.005,1,4,OK,"0.03342115437780995 * du/dx0{power: 1.0} + 0.10696486261908685 = d^2u/dx0^2{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0704532567118115)}}",3.0,0,1.3573422260992913,,2
+ODE,EPDE,Polynomial,0.005,1,1,OK,"0.015794204111381577 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.019266782860852545 * d^2u/dx0^2{power: 1.0} + 0.12764159623711546 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4099130371570314,17.270148115009633,3
+ODE,EPDE,Polynomial,0.005,1,2,OK,"0.02444449996523344 * d^2u/dx0^2{power: 1.0} + 0.06918458563150472 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008941441150591237)}}",3.0,0,1.4087557029820659,13.625973642579359,2
+ODE,EPDE,Polynomial,0.005,1,3,OK,"-0.2206686048592732 * u{power: 1.0} + -0.018709310000180765 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.1993746361791193,,2
+ODE,EPDE,Polynomial,0.005,1,4,OK,"0.02444449996523344 * d^2u/dx0^2{power: 1.0} + 0.03194474074756464 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01271934517167019)}}",3.0,0,1.4087557029820659,13.625973642579359,2
+ODE,EPDE,Spectral,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.005,1,1,OK,"0.007216805777534433 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.02857598271220026 * d^2u/dx0^2{power: 1.0} + 0.1317571144929033 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4078318536574859,11.66744755718386,3
+ODE,EPDE,Oracle,0.005,1,4,OK,"0.045921138986979346 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.23279263915998388 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.037900756226704434)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Spectral,0.005,1,3,OK,"-0.2199826417729294 * u{power: 1.0} + -0.018461203887111942 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.1998690574025441,,2
+ODE,EPDE,Spectral,0.005,1,2,OK,"0.022849898624829373 * d^2u/dx0^2{power: 1.0} + -0.3083914357733937 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -1.1030386248533453 * u{power: 2.0} + -0.18314872458379677 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008941441150591237)}}",3.0,0,1.8415960516472203,22.392816373400603,4
+ODE,EPDE,Spectral,0.005,1,4,OK,"0.03812839311911013 * d^2u/dx0^2{power: 1.0} + -0.2603550939016632 * u{power: 2.0} + -0.05111523708728839 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01271934517167019)}}",2.0,0,1.566203430021999,9.304202541679457,3
+ODE,EPDE,Inverse,0.005,1,1,OK,"-0.2945755680692903 * u{power: 1.0} * du/dx0{power: 1.0} + -0.11846076725581148 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.223975702389111 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Inverse,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.005,1,2,OK,"0.23132193190832134 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.19145908111413776 * d^2u/dx0^2{power: 1.0} * u{power: 2.0} + -0.09722665131296733 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008941441150591237)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Inverse,0.005,1,3,OK,"-0.16454681159843032 * d^2u/dx0^2{power: 1.0} + -0.5122192786491688 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.34151431259329174 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02047858718291944)}}",4.0,0,1.3775455507157786,2.2528706668357503,3
+ODE,EPDE,Total_var,0.005,1,1,OK,"0.05199330454536326 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.02187880579328054 * d^2u/dx0^2{power: 1.0} + 0.06418875818333458 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4093292620065307,15.215714005698468,3
+ODE,EPDE,Inverse,0.005,1,4,OK,"0.3268342544986936 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.05152856414375283 * d^2u/dx0^2{power: 1.0} + 0.03368766097504067 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.4026955790070634,6.523658525525941,3
+ODE,EPDE,Total_var,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.005,1,2,OK,"0.035539150404296484 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.02529519817500443 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.04614300565421215 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00036830449632067376)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Total_var,0.005,1,3,OK,"-0.21101557018370737 * u{power: 1.0} + -0.03318618431816075 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.2063355951784023,,2
+ODE,EPDE,Oracle,0.005,2,0,OK,"-2.9441158401523895 * u{power: 1.0} + -0.19210660724681838 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2248036683028605)}}",1.0,0,0.07907628039568917,0.08509502311915881,2
+ODE,EPDE,Oracle,0.005,2,2,OK,"-0.032937788891952015 * d^2u/dx0^2{power: 1.0} + 0.01494298005430926 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.0936701896168632 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.17019780103770032 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.4551595401971047 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.4068561989320916,10.134587780717856,5
+ODE,EPDE,Oracle,0.005,2,1,OK,"0.0064918936627031245 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.04719514284555881 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.08933006323489034 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0012812948399888156)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Oracle,0.005,2,4,OK,"0.0710131555464205 * u{power: 2.0} + -0.3360319063416902 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.9934408149052069 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.3660228783611286,,3
+ODE,EPDE,Gradient,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.005,2,3,OK,"-2.9441158401523895 * u{power: 1.0} + -0.6733366698145421 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.07907628039568917,0.08509502311915881,2
+ODE,EPDE,Gradient,0.005,2,1,OK,"0.00403496737428618 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.06261722553051244 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + -0.010844557774770273 * d^2u/dx0^2{power: 1.0} + -0.015196401793411734 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0012812948399888156)}}",5.0,0,1.4117942608433407,30.64752821553577,4
+ODE,EPDE,Gradient,0.005,2,2,OK,"-0.016792401484080028 * d^2u/dx0^2{power: 1.0} + 0.00568209531057251 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.03277459907307953 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.0857097837779744 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.40532214211125156 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.4104659086077196,19.806940190319253,5
+ODE,EPDE,Gradient,0.005,2,3,OK,"-2.988781192612088 * u{power: 1.0} + -0.09662791971404255 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.07888040359958007,0.08312905572067664,2
+ODE,EPDE,Gradient,0.005,2,4,OK,"-0.03055326760710225 * u{power: 2.0} + -0.1722541880688187 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -1.03958701129642 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.3936414601065987,,3
+ODE,EPDE,Gaussian_FD,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.005,2,2,OK,"-0.028318633330111045 * d^2u/dx0^2{power: 1.0} + 0.012296628450750371 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.06955839849203416 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.1423453684868162 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.487029877810769 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.4078894087225609,11.772701646956625,5
+ODE,EPDE,Gaussian_FD,0.005,2,1,OK,"0.007857156591889826 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.015769778749026946 * d^2u/dx0^2{power: 1.0} + 0.04651268725199165 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.13297350246628184 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.4106943590588499,21.088186202348343,4
+ODE,EPDE,Gaussian_FD,0.005,2,3,OK,"-2.960420993906653 * u{power: 1.0} + -0.23853986940456579 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.07897372031035585,0.08407976358987376,2
+ODE,EPDE,Polynomial,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.005,2,4,OK,"0.06120730147298911 * u{power: 2.0} + -0.28672925335951593 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -1.3108796502225015 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.3727508094712497,,3
+ODE,EPDE,Polynomial,0.005,2,1,OK,"0.005356310934322194 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.011168255053271799 * d^2u/dx0^2{power: 1.0} + 0.030077316233263693 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.12133198302444201 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.4117219927015863,29.7602094684681,4
+ODE,EPDE,Polynomial,0.005,2,3,OK,"-2.9773605821966718 * u{power: 1.0} + -0.043571481739693066 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.07890522461839893,0.08338529978007612,2
+ODE,EPDE,Polynomial,0.005,2,2,OK,"-0.02021819884945196 * d^2u/dx0^2{power: 1.0} + 0.009476548882930952 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.04201315849769133 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.10219848590101308 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.4358938833441145 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.4097004172074235,16.4602515689119,5
+ODE,EPDE,Total_var,0.005,0,2,OK,"0.0395225062989457 * d^2u/dx0^2{power: 1.0} + 0.05343962751985588 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.4053828517955722,8.464160111868251,2
+ODE,EPDE,Polynomial,0.005,2,4,OK,"-0.235400291205863 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.05718229329054225 * du/dx0{power: 1.0} + -0.3425568491825861 * u{power: 1.0} * du/dx0{power: 1.0} + -0.08570599998372856 = d^2u/dx0^2{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",5.0,0,1.4050080337026813,,4
+ODE,EPDE,Spectral,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.005,2,1,OK,"0.013939781893622518 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.012243222817277705 * d^2u/dx0^2{power: 1.0} + 0.03139807256025934 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.12759824066133177 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.4114819763035005,27.15032405449579,4
+ODE,EPDE,Spectral,0.005,2,2,OK,"-0.013152367352039923 * d^2u/dx0^2{power: 1.0} + 0.017570157432432947 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.04369067742984721 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.08234145166660038 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.3016927251999347 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.4112789600487072,25.276224812165772,5
+ODE,EPDE,Spectral,0.005,2,3,OK,"-2.903891682180454 * u{power: 1.0} + -0.2211550752017299 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.07948884912490434,0.08897070188298457,2
+ODE,EPDE,Spectral,0.005,2,4,OK,"-0.007158032797086536 * u{power: 2.0} + -0.24736934975847588 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -1.364056383662724 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.4094187378197394,,3
+ODE,EPDE,Inverse,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.005,2,1,OK,"0.19582467602714454 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.01274717843787923 * d^2u/dx0^2{power: 1.0} + -0.16852871814186235 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.23279416830146574 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.411369443378589,26.07843074751744,4
+ODE,EPDE,Inverse,0.005,2,2,OK,"0.1538054191081554 * d^2u/dx0^2{power: 1.0} + -0.13735267299487586 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.26246402155345905 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.511073992922451 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + -0.42179665648412795 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.3799110543936812,2.380029149492043,5
+ODE,EPDE,Inverse,0.005,2,3,OK,"-0.530965801407311 * d^2u/dx0^2{power: 1.0} + -0.08036544567385435 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,1.2510442090498384,1.1346755959668395,2
+ODE,EPDE,Inverse,0.005,2,4,OK,"-0.19887287223682493 * u{power: 2.0} + 0.3447493935383436 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.43139675534709904 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.2771311480856862,,3
+ODE,EPDE,Total_var,0.005,2,0,OK,"-2.7302221124592014 * u{power: 1.0} + -0.15534961124611907 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2248036683028605)}}",1.0,0,0.0841382552725303,0.1221779859874921,2
+ODE,EPDE,Total_var,0.005,2,1,OK,"0.03593262994566113 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.0057044209873534125 * d^2u/dx0^2{power: 1.0} + 0.030571755059676037 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.05141060342452106 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.412941431086997,58.24094966995815,4
+ODE,EPDE,Total_var,0.005,2,2,OK,"-0.04701159892855382 * d^2u/dx0^2{power: 1.0} + 0.031588975378480585 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.0752874660407257 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.17638750110420448 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.34221563726215887 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.403706677114819,7.136367646136863,5
+ODE,EPDE,Total_var,0.005,2,3,OK,"-2.7302221124592014 * u{power: 1.0} + -0.6365796738138428 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.0841382552725303,0.1221779859874921,2
+ODE,EPDE,Total_var,0.005,2,4,OK,"-0.2283275506918287 * u{power: 2.0} + -0.34380278304816686 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.8895504494463246 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.2565675819185873,,3
+ODE,EPDE,Oracle,0.005,3,0,OK,"-0.33541153077641706 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.07331732450130697 * u{power: 2.0} + 0.0016437156086958676 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",4.0,0,1.3644391072323547,,3
+ODE,EPDE,Oracle,0.005,3,1,OK,"-2.945411821407681 * u{power: 1.0} + -0.5620763075414319 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.07906679183355805,0.08500214633686629,2
+ODE,EPDE,Oracle,0.005,3,2,OK,"-3.017215896463281 * u{power: 2.0} + 0.08355608022045584 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.09979603132550852 = u{power: 1.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.009993388406395312)}}",4.0,0,0.3294465435031281,,3
+ODE,EPDE,Oracle,0.005,3,4,OK,"-0.22034050228303845 * u{power: 1.0} + -0.0346140018272046 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02388116339045347)}}",1.0,0,1.199611117643437,,2
+ODE,EPDE,Gradient,0.005,3,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.005,3,0,OK,"0.02270226636443054 * d^2u/dx0^2{power: 1.0} + 0.09246486011070922 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",3.0,0,1.40914519238541,14.666235492301332,2
+ODE,EPDE,Gradient,0.005,3,2,OK,"0.052727140779625765 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.006325578918317734 * d^2u/dx0^2{power: 1.0} + 0.07391002532827413 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",4.0,0,1.4128028440411242,52.5235943949796,3
+ODE,EPDE,Gradient,0.005,3,3,OK,"-0.07498493135618046 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.17927998732223957 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -1.0598550639916853 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Gradient,0.005,3,4,OK,"-0.2191631637699283 * u{power: 1.0} + -0.0329083571000283 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02388116339045347)}}",1.0,0,1.200459762579175,,2
+ODE,EPDE,Gaussian_FD,0.005,3,0,OK,"-0.29813770057484 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.04753726098023224 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.04270856221543863 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Gaussian_FD,0.005,3,1,OK,"-2.9557194347101383 * u{power: 1.0} + -0.2850438535898483 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.07899956413806726,0.08433808381776331,2
+ODE,EPDE,Total_var,0.005,1,4,OK,"0.03908547178488008 * d^2u/dx0^2{power: 1.0} + 0.01976565520061636 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02550180855584408)}}",3.0,0,1.4054806537299958,8.557488347040023,2
+ODE,EPDE,Gaussian_FD,0.005,3,2,OK,"0.01400568529735757 * d^2u/dx0^2{power: 1.0} + 0.046089745124473926 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.0665157038492968 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",4.0,0,1.4110883901773743,23.738720382374797,3
+ODE,EPDE,Polynomial,0.005,3,0,OK,"0.030487203828677235 * d^2u/dx0^2{power: 1.0} + 0.12396576532251394 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",3.0,0,1.4074043842312807,10.941574849142093,2
+ODE,EPDE,Gaussian_FD,0.005,3,4,OK,"-0.21787078527310969 * u{power: 1.0} + -0.033508489293867905 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02388116339045347)}}",1.0,0,1.201391458682549,,2
+ODE,EPDE,Polynomial,0.005,3,1,OK,"-2.9794943951282855 * u{power: 1.0} + -0.07229040154875513 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.07889929430102618,0.08332436317551777,2
+ODE,EPDE,Polynomial,0.005,3,2,OK,"0.0107272421284829 * d^2u/dx0^2{power: 1.0} + 0.033623137926360194 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.05762635949933356 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",4.0,0,1.4118204518244941,30.982341890918583,3
+ODE,EPDE,Polynomial,0.005,3,3,OK,"-0.057825516432911436 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.23694167876164388 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -1.1424840523130242 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Spectral,0.005,3,0,OK,"-0.28364319052164766 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.08316996141289223 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.1256045071116972 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Polynomial,0.005,3,4,OK,"-0.21803562568095647 * u{power: 1.0} + -0.03378204357150398 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.023733802796648273)}}",1.0,0,1.2012726152630002,,2
+ODE,EPDE,Spectral,0.005,3,1,OK,"-2.90431477054197 * u{power: 1.0} + -0.24981849998814215 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.07948329571046717,0.08892036771381504,2
+ODE,EPDE,Spectral,0.005,3,2,OK,"0.36154044992896966 * u{power: 2.0} * du/dx0{power: 1.0} + -0.11858887979361703 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.09413625125701078 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Spectral,0.005,3,3,OK,"0.019931354446653685 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.04939257601983668 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.041749340669099355 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.06899832243829727 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",7.0,0,1.4142135623730951,,4
+ODE,EPDE,Spectral,0.005,3,4,OK,"-0.21756361601981275 * u{power: 1.0} + -0.0330651520935379 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02388116339045347)}}",1.0,0,1.2016129212533377,,2
+ODE,EPDE,Inverse,0.005,3,0,OK,"0.10606149534638917 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.23655778132259347 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.3197570113950136 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + -0.19109609223631938 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",7.0,0,1.4142135623730951,,4
+ODE,EPDE,Inverse,0.005,3,2,OK,"-0.11196191935905792 * d^2u/dx0^2{power: 1.0} + -0.30738326294909046 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.35474353579363954 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",4.0,0,1.389189563754691,3.130911521102106,3
+ODE,EPDE,Inverse,0.005,3,1,OK,"-1.018969527286449 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.14961959703261085 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",3.0,0,1.170261370382155,0.9999999999996678,2
+ODE,EPDE,Inverse,0.005,3,3,OK,"-0.5048179238339423 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.26071690208807513 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.1360184481646376 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.15222393198584508 * d^2u/dx0^2{power: 1.0} + 0.011323517499643757 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",6.0,0,1.3802599776294082,2.4004091344741667,5
+ODE,EPDE,Inverse,0.005,3,4,OK,"-0.4181957388525831 * du/dx0{power: 1.0} * u{power: 1.0} + 0.026431199350500926 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12021715386048779)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Total_var,0.005,3,0,OK,"-0.3384123063440923 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.2862277019641386 * u{power: 2.0} + 0.04979235893685476 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.004568121071726101 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",5.0,0,1.2163517218448636,,4
+ODE,EPDE,Total_var,0.005,3,1,OK,"-2.7300347518687067 * u{power: 1.0} + -0.5247274134703683 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.0841459626460354,0.12222364360624459,2
+ODE,EPDE,Total_var,0.005,3,2,OK,"0.03671964610587221 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.02459180861358896 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.02034793307645373 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Oracle,0.005,4,0,OK,"0.01637249954266294 * d^2u/dx0^2{power: 1.0} + 0.05509289971856066 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.10458734495069644 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.4105597163715804,20.31364579600621,3
+ODE,EPDE,Total_var,0.005,3,4,OK,"-2.7300347518687067 * u{power: 1.0} + -0.5462213987038506 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12021715386048779)}}",1.0,0,0.0841459626460354,0.12222364360624459,2
+ODE,EPDE,Oracle,0.005,4,1,OK,"-0.09680446352241386 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.04352967004230224 * du/dx0{power: 1.0} + 0.04333911565740058 = d^2u/dx0^2{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00017397618617861295)}}",4.0,0,1.3573422260992913,,3
+ODE,EPDE,Oracle,0.005,4,3,OK,"-2.9429984852529354 * u{power: 1.0} + -0.9761487820200292 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015707501892566863)}}",1.0,0,0.07908464812357419,0.08517676398929053,2
+ODE,EPDE,Oracle,0.005,4,4,OK,"0.07345445327241691 * u{power: 2.0} + -0.3358004669132583 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.9856157087006062 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0019615255251472325)}}",4.0,0,1.3643448187121496,,3
+ODE,EPDE,Gradient,0.005,4,0,OK,"0.005048484117938196 * d^2u/dx0^2{power: 1.0} + 0.010985106416090823 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.04350123457799344 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.4130877645309077,65.80594743744139,3
+ODE,EPDE,Oracle,0.005,3,3,OK,"0.011350265580121758 * d^2u/dx0^2{power: 1.0} + 0.006161628533990165 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01370275566346773)}}",3.0,0,1.4116813560374195,29.283524082949153,2
+ODE,EPDE,Oracle,0.005,4,2,OK,"0.04025586893308028 * d^2u/dx0^2{power: 1.0} + 0.10941387577338642 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.005603657368669498)}}",3.0,0,1.4052187320648608,8.312135992111573,2
+ODE,EPDE,Gradient,0.005,4,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.005,4,3,OK,"-2.9564238279833903 * u{power: 1.0} + -0.26402584638298454 * du/dx0{power: 1.0} + -0.00010029054755856833 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015707501892566863)}}",0.0,1,0.00704661644090488,0.015206558056689183,3
+ODE,EPDE,Gradient,0.005,4,4,OK,"-0.16979685781133713 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.010486541012089495 * d^2u/dx0^2{power: 1.0} + -0.11249999095291088 * u{power: 2.0} + -0.022959413633419412 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00531926140724696)}}",3.0,0,1.484882002642482,32.003644284400615,4
+ODE,EPDE,Gaussian_FD,0.005,4,0,OK,"0.010996643478391894 * d^2u/dx0^2{power: 1.0} + 0.032877331934777244 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.0882407199779185 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.4117603067945936,30.224121406952744,3
+ODE,EPDE,Gaussian_FD,0.005,4,1,OK,"0.05230643603407989 * d^2u/dx0^2{power: 1.0} * u{power: 2.0} + -0.009049104451472782 * d^2u/dx0^2{power: 1.0} + -0.048563290233345484 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00017397618617861295)}}",4.0,0,1.4121950569494794,36.722435190012774,3
+ODE,EPDE,Gaussian_FD,0.005,4,3,OK,"0.007757805916344195 * d^2u/dx0^2{power: 1.0} + 0.28831306267597334 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015707501892566863)}}",3.0,0,1.4124832533947551,42.830730607582666,2
+ODE,EPDE,Gaussian_FD,0.005,4,4,OK,"-0.06857055737649277 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.16320300826445674 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0644583608850276)}}",5.0,0,0.9999999999999999,,2
+ODE,EPDE,Polynomial,0.005,4,0,OK,"0.004779548011237201 * d^2u/dx0^2{power: 1.0} + 0.011014398117425607 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.03179698350824004 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.4131477577377838,69.50789106979364,3
+ODE,EPDE,Polynomial,0.005,4,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.005,4,3,OK,"0.004779548011237201 * d^2u/dx0^2{power: 1.0} + 0.011014398117425607 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.02840243787432481 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0013685802383493215)}}",4.0,0,1.4131477577377838,69.50789106979364,3
+ODE,EPDE,Polynomial,0.005,4,4,OK,"-0.21057675843973592 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.0819958724910832 * u{power: 2.0} + -0.019212356260099834 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00531926140724696)}}",4.0,0,1.3584647336728852,,3
+ODE,EPDE,Spectral,0.005,4,0,OK,"0.004510235297564177 * d^2u/dx0^2{power: 1.0} + 0.011760795616540025 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.028915197524658046 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.413207832636293,73.65747354304521,3
+ODE,EPDE,Spectral,0.005,4,1,OK,"-0.0020752056984854636 * d^2u/dx0^2{power: 1.0} + 0.017558354152972282 * d^2u/dx0^2{power: 1.0} * u{power: 2.0} + 0.045673034296937275 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00017397618617861295)}}",4.0,0,1.4137509009201104,160.07492736881574,3
+ODE,EPDE,Spectral,0.005,4,3,OK,"0.004510235297564177 * d^2u/dx0^2{power: 1.0} + 0.011760795616540025 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.02547656849733644 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0013685802383493215)}}",4.0,0,1.413207832636293,73.65747354304521,3
+ODE,EPDE,Spectral,0.005,4,4,OK,"-0.08732158510343058 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.1710131634896478 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0644583608850276)}}",5.0,0,0.9999999999999999,,2
+ODE,EPDE,Inverse,0.005,4,0,OK,"-0.11224163117044546 * d^2u/dx0^2{power: 1.0} + -0.3076117799128401 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.44186365427178764 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.3891272662644993,3.1239059745910693,3
+ODE,EPDE,Inverse,0.005,4,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.005,3,3,OK,"0.011077481460743213 * d^2u/dx0^2{power: 1.0} + 0.18649447328513882 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.05171677883415862)}}",3.0,0,1.4117422589652566,30.003803046366635,2
+ODE,EPDE,Inverse,0.005,4,3,OK,"-0.36155910571066135 * u{power: 1.0} * du/dx0{power: 1.0} + -0.06259931781056198 * du/dx0{power: 1.0} + -0.09329143216144689 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015707501892566863)}}",4.0,0,1.4046742755862325,,3
+ODE,EPDE,Inverse,0.005,4,4,OK,"-0.16459627561556803 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.011962973720905573 * d^2u/dx0^2{power: 1.0} + 0.19597573042999222 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.33079460224573426 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0019615255251472325)}}",5.0,0,1.4115445527484713,27.785504722236453,4
+ODE,EPDE,Total_var,0.005,4,0,OK,"0.0025946015140068347 * d^2u/dx0^2{power: 1.0} + 0.04055643735714388 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.0669073505468868 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.4136350800484812,128.03201200805665,3
+ODE,EPDE,Total_var,0.005,4,1,OK,"0.038607254480247336 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.07259153640264152 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09275701553383132)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Total_var,0.005,4,3,OK,"-0.09816559564968667 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.27446935420225144 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09829790096591143)}}",5.0,0,0.9999999999999999,,2
+ODE,EPDE,Total_var,0.005,4,4,OK,"-0.0030354017839807246 * d^2u/dx0^2{power: 1.0} + 0.14962960656762778 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0644583608850276)}}",3.0,0,1.413536778237471,109.44046658973258,2
+ODE,EPDE,Gaussian_FD,0.005,4,2,OK,"0.01278525667704379 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.003172404898855524 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.027522104609825473)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Gradient,0.005,4,2,OK,"-0.2224662675498456 * u{power: 1.0} + -0.07090947066275576 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.014098672982878445)}}",1.0,0,1.198079122633256,,2
+ODE,EPDE,Oracle,0.01,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.01,0,1,OK,"-2.949087245189321 * u{power: 1.0} + -0.08606037904548391 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.07904114520321188,0.08475008850114006,2
+ODE,EPDE,Spectral,0.005,4,2,OK,"0.027841931393633196 * d^2u/dx0^2{power: 1.0} + 0.07725778581853998 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00755731844129816)}}",3.0,0,1.4079960181256646,11.97282842134245,2
+ODE,EPDE,Oracle,0.01,0,4,OK,"-2.949087245189321 * u{power: 1.0} + -0.8019346820202462 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07904114520321188,0.08475008850114006,2
+ODE,EPDE,Oracle,0.01,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.01,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.005,4,2,OK,"0.022846199001582107 * d^2u/dx0^2{power: 1.0} + 0.02309264871793142 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.011469220858635863)}}",3.0,0,1.409113017444585,14.574268110355817,2
+ODE,EPDE,Gradient,0.01,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.01,0,2,OK,"-0.07649387559007428 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.15106224340649177 * u{power: 2.0} + -0.006432382756557333 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",4.0,0,1.310525253446928,,3
+ODE,EPDE,Inverse,0.005,4,2,OK,"0.2017351039822687 * du/dx0{power: 1.0} + 0.02426443894089525 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.059664725040436475)}}",3.0,0,1.403150038622377,,2
+ODE,EPDE,Gradient,0.01,0,4,OK,"-2.9486472619223822 * u{power: 1.0} + -0.03392149783042129 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07904411717297247,0.08477937531102071,2
+ODE,EPDE,Gradient,0.01,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,0,2,OK,"0.02891882238556824 * d^2u/dx0^2{power: 1.0} + -0.24867460093935256 * u{power: 2.0} + -0.026665466696143527 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",2.0,0,1.5615987850198387,12.115973949904106,3
+ODE,EPDE,Gaussian_FD,0.01,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,0,4,OK,"-2.9164288902503936 * u{power: 1.0} + -0.26042110555468023 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07933537591907147,0.08756263122634596,2
+ODE,EPDE,Total_var,0.005,4,2,OK,"0.038607254480247336 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.25960900233854534 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.009086424030348999)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Polynomial,0.01,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.01,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.01,0,2,OK,"0.04022809539654426 * d^2u/dx0^2{power: 1.0} + 0.10655866128214794 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00620915424518694)}}",3.0,0,1.4052249476102716,8.317791671873222,2
+ODE,EPDE,Polynomial,0.01,0,2,OK,"-0.3759811248242038 * u{power: 1.0} + -0.05328617478749492 * d^2u/dx0^2{power: 1.0} + -0.13559380266821128 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.005830771690969649)}}",0.0,1,1.0753616977784424,6.29670478833059,3
+ODE,EPDE,Polynomial,0.01,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.005,3,3,OK,"0.03774140576687163 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.25960444520778847 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.10554577044457229)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Polynomial,0.01,0,4,OK,"-2.87859937852967 * u{power: 1.0} + -0.0896791560831656 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.07986911187492447,0.09231915310274968,2
+ODE,EPDE,Spectral,0.01,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.01,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.01,0,2,OK,"-0.25427266744417387 * u{power: 2.0} + 0.030091988854406327 * d^2u/dx0^2{power: 1.0} + 0.1474081798443285 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0022125953896206182)}}",2.0,0,1.5644608518153562,11.67603997595264,3
+ODE,EPDE,Spectral,0.01,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.01,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.01,0,4,OK,"-2.859402682296245 * u{power: 1.0} + -0.30581739358540483 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.080222312007885,0.09527751451370976,2
+ODE,EPDE,Inverse,0.01,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.01,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.01,0,2,OK,"-0.11186620898612137 * d^2u/dx0^2{power: 1.0} + -0.3078396025428641 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.42851630760039067 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0022125953896206182)}}",4.0,0,1.3892108810813582,3.133317099645834,3
+ODE,EPDE,Total_var,0.01,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.01,0,1,OK,"-2.7303768124506353 * u{power: 1.0} + -0.05224161115362639 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2518044796979406)}}",1.0,0,0.08413189599955523,0.12214029841996261,2
+ODE,EPDE,Inverse,0.01,0,4,OK,"-0.6220769834258841 * du/dx0{power: 1.0} + 0.6072519529997344 * u{power: 2.0} + -0.3199502262262876 * u{power: 1.0} + -0.13345003473823663 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",0.0,1,1.3591506802864604,1.0989546844881386,3
+ODE,EPDE,Total_var,0.01,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Oracle,0.01,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.01,0,4,OK,"-2.7303768124506353 * u{power: 1.0} + -0.7681159141283886 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.08413189599955523,0.12214029841996261,2
+ODE,EPDE,Oracle,0.01,1,1,OK,"-0.2488604643160881 * du/dx0{power: 1.0} + -3.0002371896916675 * u{power: 1.0} + -1.0506149768441044 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.000273837683409589)}}",0.0,1,0.0003644574417940898,0.00038664613061072675,3
+ODE,EPDE,Oracle,0.01,1,2,OK,"-0.09584796466621437 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.04245037023819956 * du/dx0{power: 1.0} + 0.00903208211989583 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008941441150591237)}}",4.0,0,1.3573422260992913,,3
+ODE,EPDE,Oracle,0.01,1,3,OK,"-0.21958377230044962 * u{power: 1.0} + -0.019523772443960846 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.2001565680821316,,2
+ODE,EPDE,Gradient,0.01,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.01,1,1,OK,"0.04802810158659509 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.0009765774339018285 * d^2u/dx0^2{power: 1.0} + 0.02187097582190729 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4139958555890757,340.1505537542242,3
+ODE,EPDE,Gradient,0.01,1,2,OK,"-0.004963553877866276 * d^2u/dx0^2{power: 1.0} + 0.0802107681501784 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + -0.022993630519018517 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.33466758111495587 * u{power: 2.0} + -0.13725633608833152 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00021925085357308904)}}",4.0,0,1.1818425429485222,70.26273336954652,5
+ODE,EPDE,Gradient,0.01,1,4,OK,"0.015212703204123155 * d^2u/dx0^2{power: 1.0} + -0.20841310542074398 * u{power: 2.0} + -0.029761740312090453 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01271934517167019)}}",2.0,0,1.5415844032310528,22.52962445632159,3
+ODE,EPDE,Gradient,0.01,1,3,OK,"-0.2155799141130367 * u{power: 1.0} + -0.01160234302193426 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.2030433034956687,,2
+ODE,EPDE,Gaussian_FD,0.01,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,1,1,OK,"0.03667648039444773 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.016152178333378158 * d^2u/dx0^2{power: 1.0} + 0.08387528381080764 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4106089352874853,20.590063858342226,3
+ODE,EPDE,Gaussian_FD,0.01,1,2,OK,"0.026860532145842754 * d^2u/dx0^2{power: 1.0} + 0.08446657118866684 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00799204234646455)}}",3.0,0,1.4082154856651898,12.407279637773948,2
+ODE,EPDE,Gaussian_FD,0.01,1,4,OK,"0.026814544475042883 * du/dx0{power: 1.0} + 0.1411084372294339 = d^2u/dx0^2{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0704532567118115)}}",3.0,0,1.3573422260992913,,2
+ODE,EPDE,Gaussian_FD,0.01,1,3,OK,"-0.21594631283129131 * u{power: 1.0} + -0.017058069758143078 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.202779082934093,,2
+ODE,EPDE,Polynomial,0.01,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.01,1,1,OK,"0.05113024103932042 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.003889371335434117 * d^2u/dx0^2{power: 1.0} + 0.0320793077530393 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4133463182563355,85.41346645749637,3
+ODE,EPDE,Polynomial,0.01,1,3,OK,"-0.21594945545627614 * u{power: 1.0} + -0.016591206960803326 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.2027768167411752,,2
+ODE,EPDE,Polynomial,0.01,1,2,OK,"0.01736670900005037 * d^2u/dx0^2{power: 1.0} + 0.0627412889389039 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00799204234646455)}}",3.0,0,1.4103375991436822,19.153633634961317,2
+ODE,EPDE,Polynomial,0.01,1,4,OK,"0.01736670900005037 * d^2u/dx0^2{power: 1.0} + 0.020728552281357372 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01271934517167019)}}",3.0,0,1.4103375991436822,19.153633634961317,2
+ODE,EPDE,Spectral,0.01,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.01,1,2,OK,"-0.014979659248250437 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.005462800170265961 * d^2u/dx0^2{power: 1.0} + -0.0013774038718632074 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.02423614473648417 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.18161628664718196 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00021925085357308904)}}",6.0,0,1.4129953360366898,60.81621594439344,5
+ODE,EPDE,Spectral,0.01,1,1,OK,"-0.04907798721245429 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.0331935772486333 * d^2u/dx0^2{power: 1.0} + 0.15108367334495684 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4067989753437566,10.057254345166358,3
+ODE,EPDE,Spectral,0.01,1,3,OK,"-0.2157087356749172 * u{power: 1.0} + -0.01671799354945359 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.2029504054490163,,2
+ODE,EPDE,Inverse,0.01,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.01,1,1,OK,"-0.2926640569893935 * u{power: 1.0} * du/dx0{power: 1.0} + -0.11760132358764318 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.22520737510161287 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Spectral,0.01,1,4,OK,"-0.2157087356749172 * u{power: 1.0} + -0.006951404045142434 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.030432912188302255)}}",1.0,0,1.2029504054490163,,2
+ODE,EPDE,Inverse,0.01,1,2,OK,"0.22896543121711257 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.18872256044671817 * d^2u/dx0^2{power: 1.0} * u{power: 2.0} + -0.09501756466209238 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008941441150591237)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Oracle,0.01,1,4,OK,"0.04530726592803839 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.23734129284381147 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.03757842046271237)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Inverse,0.01,1,3,OK,"-0.16421208650061644 * d^2u/dx0^2{power: 1.0} + -0.5115355296826538 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.3410524564676806 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02047858718291944)}}",4.0,0,1.3776191458364595,2.256558803397489,3
+ODE,EPDE,Inverse,0.01,1,4,OK,"0.32266957633459803 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.051127351051253225 * d^2u/dx0^2{power: 1.0} + 0.03315279209509042 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.4027853902702936,6.573653484512014,3
+ODE,EPDE,Total_var,0.01,1,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.01,1,1,OK,"0.046627812501075026 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.022678324836883867 * d^2u/dx0^2{power: 1.0} + 0.06566759775277889 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00042670543444982354)}}",4.0,0,1.4091505442736216,14.681646706112758,3
+ODE,EPDE,Oracle,0.01,2,0,OK,"-2.944038070636655 * u{power: 1.0} + -0.1950342317424234 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2248036683028605)}}",1.0,0,0.07907685719159128,0.0851006625286577,2
+ODE,EPDE,Total_var,0.01,1,3,OK,"-0.21037196144049528 * u{power: 1.0} + -0.032751445891679755 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,1.2067999503529427,,2
+ODE,EPDE,Total_var,0.01,1,2,OK,"-0.21472887921595865 * u{power: 2.0} + -0.34318211608031446 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.8115127602209176 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008941441150591237)}}",4.0,0,1.2660566865166099,,3
+ODE,EPDE,Oracle,0.01,2,1,OK,"0.0072086734198597464 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.046273167578265925 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.08889488948614971 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0012812948399888156)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Oracle,0.01,2,2,OK,"-2.999238809709773 * u{power: 1.0} + -0.2500185559570877 * du/dx0{power: 1.0} + -0.1541607471742622 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",0.0,1,7.953689238875482e-05,0.00025292877154156016,3
+ODE,EPDE,Oracle,0.01,2,3,OK,"-2.944038070636655 * u{power: 1.0} + -0.671986154566836 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.07907685719159128,0.0851006625286577,2
+ODE,EPDE,Oracle,0.01,2,4,OK,"0.07396896709186275 * u{power: 2.0} + -0.33578652199755943 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.9910008601873888 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.36399101080491,,3
+ODE,EPDE,Gradient,0.01,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.01,2,1,OK,"0.00704047029554405 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.0021106946065311055 * d^2u/dx0^2{power: 1.0} + 0.004781400880465831 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.020724044290371023 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.4137429874829646,157.38355706695214,4
+ODE,EPDE,Total_var,0.01,0,2,OK,"0.039135784698816935 * d^2u/dx0^2{power: 1.0} + 0.011682107113875686 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.08773113295034476)}}",3.0,0,1.405469394526183,8.546637177359715,2
+ODE,EPDE,Gradient,0.01,2,4,OK,"-0.15723384258803838 * u{power: 2.0} + -0.06507220915616518 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.5827738758257464 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.3062186513830931,,3
+ODE,EPDE,Gradient,0.01,2,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.01,2,2,OK,"0.007552338432923599 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.005940316551836203 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.008635991339101553 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.051433910209457805 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",7.0,0,1.4142135623730951,,4
+ODE,EPDE,Gaussian_FD,0.01,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,2,1,OK,"0.012851357344714558 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.010699537520295 * d^2u/dx0^2{power: 1.0} + 0.025706771238669948 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.11571708607431859 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.4118266368839618,31.062481858493715,4
+ODE,EPDE,Gaussian_FD,0.01,2,2,OK,"-0.01582169756991049 * d^2u/dx0^2{power: 1.0} + 0.015584690519162336 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.04288550732200875 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.08902399961268215 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.37760390358508306 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.410682761189516,21.01914128933328,5
+ODE,EPDE,Gaussian_FD,0.01,2,3,OK,"-2.9238469049005027 * u{power: 1.0} + -0.13146567506432538 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.07925528125096515,0.08681286660918108,2
+ODE,EPDE,Gaussian_FD,0.01,2,4,OK,"-0.04973787817335921 * u{power: 2.0} + -0.20361753139469588 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -1.0513369148437748 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.3805936031669457,,3
+ODE,EPDE,Polynomial,0.01,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.01,2,1,OK,"0.006992016845809691 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.007213698392953754 * d^2u/dx0^2{power: 1.0} + 0.016072387512970767 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.10450570178138259 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.4126046742509866,46.05962417742145,4
+ODE,EPDE,Polynomial,0.01,2,3,OK,"0.009950809698592909 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.025176265811126926 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Polynomial,0.01,2,2,OK,"-0.008284252444814875 * d^2u/dx0^2{power: 1.0} + 0.00979087931825166 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.024930012920687562 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.05350955463110054 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.3342392619174395 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.4123657652221402,40.11046327388137,5
+ODE,EPDE,Polynomial,0.01,2,4,OK,"-0.11658487425855518 * u{power: 2.0} + -0.09939438988543943 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.92067928077695 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.3345288754503566,,3
+ODE,EPDE,Spectral,0.01,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.01,2,1,OK,"0.016780010944073838 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.008895833181641638 * d^2u/dx0^2{power: 1.0} + 0.019585429282838646 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.09277172581020682 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.4122292671340937,37.35468128793444,4
+ODE,EPDE,Spectral,0.01,2,2,OK,"-0.008254968043066536 * d^2u/dx0^2{power: 1.0} + 0.019278224566107886 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.030038427093240564 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.05729196719420378 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.22469021223665223 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.4123723009005489,40.25266638242073,5
+ODE,EPDE,Spectral,0.01,2,3,OK,"-2.878448763542999 * u{power: 1.0} + -0.1380479769177696 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.07987166389226745,0.09234101899263703,2
+ODE,EPDE,Spectral,0.01,2,4,OK,"-0.06676130742561824 * u{power: 2.0} + -0.20759424436834373 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -1.101415855433065 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.3689425847061487,,3
+ODE,EPDE,Inverse,0.01,2,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.01,2,1,OK,"0.1953199489284627 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.011240674189670369 * d^2u/dx0^2{power: 1.0} + -0.16248441062685356 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.2261272128996051 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.4117058241199336,29.56869361006089,4
+ODE,EPDE,Inverse,0.01,2,2,OK,"0.15295857191259163 * d^2u/dx0^2{power: 1.0} + -0.13340604337355377 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.2610517341625481 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.5061247700387547 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + -0.41669626674197013 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.3800978743386398,2.3908851257527552,5
+ODE,EPDE,Inverse,0.01,2,3,OK,"-0.5311035491769398 * d^2u/dx0^2{power: 1.0} + -0.0804227795210171 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,1.2510234708236925,1.1345980157425808,2
+ODE,EPDE,Total_var,0.01,2,0,OK,"-2.7269171654595974 * u{power: 1.0} + -0.16486401424056749 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.2248036683028605)}}",1.0,0,0.08427509698616945,0.12298549822917804,2
+ODE,EPDE,Inverse,0.01,2,4,OK,"-0.19531513824720811 * u{power: 2.0} + 0.34211663582266594 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.43533162177613616 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.2796168927722604,,3
+ODE,EPDE,Total_var,0.01,2,2,OK,"-0.04495268762565376 * d^2u/dx0^2{power: 1.0} + 0.03066071818249967 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.06975842609013254 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.166919864507024 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.32277370038256414 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004366001733482327)}}",6.0,0,1.4041675284877968,7.456945525825044,5
+ODE,EPDE,Total_var,0.01,2,1,OK,"0.034804987849782 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.004877803180843028 * d^2u/dx0^2{power: 1.0} + 0.028593815161590326 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.04696059083946111 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",5.0,0,1.41312583962952,68.10806388055094,4
+ODE,EPDE,Total_var,0.01,2,4,OK,"-0.22064458039523527 * u{power: 2.0} + -0.34562747536453553 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.8893925759814266 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",4.0,0,1.261927469643851,,3
+ODE,EPDE,Total_var,0.01,2,3,OK,"-2.7269171654595974 * u{power: 1.0} + -0.6418159370649801 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",1.0,0,0.08427509698616945,0.12298549822917804,2
+ODE,EPDE,Oracle,0.01,3,1,OK,"-2.9437776100864332 * u{power: 1.0} + -0.5629524350641825 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.07907879506905556,0.08511960404856671,2
+ODE,EPDE,Oracle,0.01,3,0,OK,"-0.3359659718921714 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.07242170516687176 * u{power: 2.0} + 0.0007838930176495571 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",4.0,0,1.365054836227097,,3
+ODE,EPDE,Oracle,0.01,3,2,OK,"-3.0133875192840507 * u{power: 2.0} + 0.08374384074920144 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.09804498010461903 = u{power: 1.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.009993388406395312)}}",4.0,0,0.3294465435031281,,3
+ODE,EPDE,Oracle,0.01,3,4,OK,"-0.2203915800674231 * u{power: 1.0} + -0.03410063455849786 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02388116339045347)}}",1.0,0,1.1995743025065522,,2
+ODE,EPDE,Gradient,0.01,3,0,OK,"0.011941977593843673 * d^2u/dx0^2{power: 1.0} + -0.21730470619837086 * u{power: 2.0} + -0.05582671323975502 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",2.0,0,1.5473415857013535,28.69377586340586,3
+ODE,EPDE,Gradient,0.01,3,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.01,3,2,OK,"0.008335751762065587 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.29700310994952606 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Gradient,0.01,3,4,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.01,3,3,OK,"-0.3039477036859104 * u{power: 1.0} + -0.027260886365742646 * d^2u/dx0^2{power: 1.0} + -0.072658455051686 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",0.0,1,1.1326650339984232,12.401333188185488,3
+ODE,EPDE,Gaussian_FD,0.01,3,0,OK,"0.028661616125143684 * d^2u/dx0^2{power: 1.0} + 0.11682593903000713 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",3.0,0,1.407812701877795,11.632844730928108,2
+ODE,EPDE,Gaussian_FD,0.01,3,1,OK,"-2.9593367266255286 * u{power: 1.0} + -0.02244863432938472 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.07897941441900672,0.08413683554386987,2
+ODE,EPDE,Gaussian_FD,0.01,3,2,OK,"0.028661616125143684 * d^2u/dx0^2{power: 1.0} + 0.08333041753798669 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.009993388406395312)}}",3.0,0,1.407812701877795,11.632844730928108,2
+ODE,EPDE,Gaussian_FD,0.01,3,3,OK,"-0.22052843436670486 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.019508757012320427 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.009493770335468709 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Total_var,0.01,1,4,OK,"-0.003412286698469968 * d^2u/dx0^2{power: 1.0} + 0.10288162054365858 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0836829400378219)}}",3.0,0,1.4134527249257935,97.35390792092787,2
+ODE,EPDE,Polynomial,0.01,3,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,3,4,OK,"-0.21953690632934272 * u{power: 1.0} + -0.033702533830483036 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.023733802796648273)}}",1.0,0,1.2001903505785587,,2
+ODE,EPDE,Polynomial,0.01,3,2,OK,"0.003322620510832576 * d^2u/dx0^2{power: 1.0} + 0.3010590190802837 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.009993388406395312)}}",3.0,0,1.4134727228082427,99.98088407216402,2
+ODE,EPDE,Polynomial,0.01,3,0,OK,"0.014161598448972574 * d^2u/dx0^2{power: 1.0} + 0.05069325820318796 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",3.0,0,1.4110535683352334,23.477833565947794,2
+ODE,EPDE,Polynomial,0.01,3,3,OK,"0.29394928510077944 * u{power: 1.0} * du/dx0{power: 1.0} + 0.5723090734949937 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Polynomial,0.01,3,4,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.01,3,0,OK,"-0.06099261690616316 * u{power: 2.0} + -0.22389303992821435 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -1.0394794819370146 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",4.0,0,1.3728978803615166,,3
+ODE,EPDE,Spectral,0.01,3,1,OK,"-2.881307007122339 * u{power: 1.0} + -0.14775794269636844 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.0798238200185856,0.09192982424508947,2
+ODE,EPDE,Spectral,0.01,3,2,OK,"-1.0704851212598498 * u{power: 1.0} + -0.294912042873596 * d^2u/dx0^2{power: 1.0} + -0.3464328198903763 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.009993388406395312)}}",0.0,1,0.6442613302787854,1.0641021824614083,3
+ODE,EPDE,Spectral,0.01,3,4,OK,"-2.9424711459242325 * u{power: 1.0} + -0.2770704940801926 * du/dx0{power: 1.0} + -0.01150157358714519 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.023733802796648273)}}",0.0,1,0.011599921115036695,0.02112003317921637,3
+ODE,EPDE,Spectral,0.01,3,3,OK,"0.014391722997478186 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.006230779157694201 * d^2u/dx0^2{power: 1.0} + 0.0015391873967064214 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",4.0,0,1.4128239956694086,53.32244036128994,3
+ODE,EPDE,Inverse,0.01,3,2,OK,"-0.112564393183934 * d^2u/dx0^2{power: 1.0} + -0.30957185506308027 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.3482712144620926 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",4.0,0,1.3890553843515696,3.1158676877970253,3
+ODE,EPDE,Inverse,0.01,3,1,OK,"-0.3147883663373289 * u{power: 1.0} + -0.14900480282183534 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.9114098022954769,0.8958362853851655,2
+ODE,EPDE,Inverse,0.01,3,0,OK,"0.21230783472274206 * d^2u/dx0^2{power: 1.0} + 0.3737076459522993 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.5282703802871952 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + -0.15622681929218582 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",5.0,0,1.3671360134442234,1.8568920411181071,4
+ODE,EPDE,Inverse,0.01,3,3,OK,"-0.5087736655243624 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.26205766961398974 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.1366962169002843 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.15338553732912882 * d^2u/dx0^2{power: 1.0} + 0.00610993399273753 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004782501081274006)}}",6.0,0,1.3800036772891657,2.385395434505859,5
+ODE,EPDE,Inverse,0.01,3,4,OK,"-0.4208913385582592 * du/dx0{power: 1.0} * u{power: 1.0} + 0.014003485491589083 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12021715386048779)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Oracle,0.01,3,3,OK,"0.011413302143841855 * d^2u/dx0^2{power: 1.0} + 0.011009207850602873 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.014771075971807851)}}",3.0,0,1.411667281935748,29.1219780107456,2
+ODE,EPDE,Total_var,0.01,3,2,OK,"0.05218323840045899 * d^2u/dx0^2{power: 1.0} + -0.3508360379176937 * u{power: 2.0} + -0.10046432250506665 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008538704039096028)}}",2.0,0,1.6107170825666617,7.138682055232456,3
+ODE,EPDE,Total_var,0.01,3,0,OK,"-0.3364535879757021 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.2885862490900694 * u{power: 2.0} + 0.05123549240207652 * u{power: 2.0} * d^2u/dx0^2{power: 1.0} + 0.00567571591118673 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",5.0,0,1.2147226481013353,,4
+ODE,EPDE,Total_var,0.01,3,1,OK,"-2.732727506688444 * u{power: 1.0} + -0.5279241999027656 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",1.0,0,0.0840357724362397,0.12156886429011127,2
+ODE,EPDE,Oracle,0.01,4,0,OK,"0.01637343085880198 * d^2u/dx0^2{power: 1.0} + 0.05427555754828849 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.10415417746203628 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.4105595083165954,20.312493161704293,3
+ODE,EPDE,Oracle,0.01,4,1,OK,"-0.09588057537501044 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.043697375791289114 * du/dx0{power: 1.0} + 0.043609494513247526 = d^2u/dx0^2{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00017397618617861295)}}",4.0,0,1.3573422260992913,,3
+ODE,EPDE,Total_var,0.01,3,4,OK,"-2.732727506688444 * u{power: 1.0} + -0.5498878262962676 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12021715386048779)}}",1.0,0,0.0840357724362397,0.12156886429011127,2
+ODE,EPDE,Oracle,0.01,4,3,OK,"-2.943471881495106 * u{power: 1.0} + -0.9746097033625444 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015707501892566863)}}",1.0,0,0.07908108176021555,0.08514194439820644,2
+ODE,EPDE,Oracle,0.01,4,4,OK,"-0.026956198919493343 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.3339096831533861 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.9807881797289945 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0019615255251472325)}}",6.0,0,1.4142135623730951,,3
+ODE,EPDE,Gradient,0.01,4,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gradient,0.01,4,0,OK,"-0.07761949912375811 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.15161360792878575 * u{power: 2.0} + -0.04528971875041031 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.005519142865918249)}}",4.0,0,1.3101405964182595,,3
+ODE,EPDE,Gaussian_FD,0.01,4,0,OK,"0.00530664356004635 * d^2u/dx0^2{power: 1.0} + 0.012138774496056109 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.03922976169157212 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.4130301731735322,62.605354979240346,3
+ODE,EPDE,Gradient,0.01,4,4,OK,"0.008497790743000071 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + 0.0018642770845724243 * d^2u/dx0^2{power: 1.0} + 0.0030517992721659374 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.023290997816223766 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00021936243004540268)}}",5.0,0,1.4137979336192992,178.1855033710361,4
+ODE,EPDE,Gradient,0.01,4,3,OK,"-0.010220722978421738 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.007547155175566828 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0013685802383493215)}}",3.0,0,1.3573422260992913,,2
+ODE,EPDE,Oracle,0.01,4,2,OK,"0.011445954576477011 * d^2u/dx0^2{power: 1.0} + 0.02774073801534407 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00755731844129816)}}",3.0,0,1.4116599916211272,29.038998422894277,2
+ODE,EPDE,Gaussian_FD,0.01,4,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,4,3,OK,"0.004297777187986696 * d^2u/dx0^2{power: 1.0} + 0.29417185400079393 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015707501892566863)}}",3.0,0,1.4132552234768079,77.29803246881114,2
+ODE,EPDE,Gaussian_FD,0.01,4,4,OK,"0.004297777187986696 * d^2u/dx0^2{power: 1.0} + 0.12290650422664025 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0644583608850276)}}",3.0,0,1.4132552234768079,77.29803246881114,2
+ODE,EPDE,Polynomial,0.01,4,0,OK,"-0.13655976396603098 * u{power: 2.0} + -0.11866284786018597 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.8891630315909483 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.005519142865918249)}}",4.0,0,1.3206351741419515,,3
+ODE,EPDE,Polynomial,0.01,4,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.01,4,3,OK,"-0.01581928156836866 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.01810055435339073 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0013685802383493215)}}",3.0,0,1.3573422260992913,,2
+ODE,EPDE,Polynomial,0.01,4,4,OK,"0.00044760639489383825 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.0069286321502356465 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0952905046764292)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Spectral,0.01,4,0,OK,"0.018264418270252845 * d^2u/dx0^2{power: 1.0} + 0.06428210391010838 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.005519142865918249)}}",3.0,0,1.4101370209166788,18.214851054606985,2
+ODE,EPDE,Spectral,0.01,4,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.01,4,3,OK,"-0.11951115925186011 * u{power: 2.0} + -0.1785993499551074 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.8907110400978164 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015707501892566863)}}",4.0,0,1.3324961814088543,,3
+ODE,EPDE,Spectral,0.01,4,4,OK,"0.00022828879901752968 * d^2u/dx0^2{power: 1.0} + 0.12267895007489578 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0644583608850276)}}",3.0,0,1.414162673309278,1455.0954724413057,2
+ODE,EPDE,Inverse,0.01,4,0,OK,"-0.11204702589503887 * d^2u/dx0^2{power: 1.0} + -0.3062920059898012 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.44559395430597404 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.3891706084872342,3.1287760865820435,3
+ODE,EPDE,Inverse,0.01,4,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.01,4,3,OK,"-0.3595720390193198 * u{power: 1.0} * du/dx0{power: 1.0} + -0.06243778696860403 * du/dx0{power: 1.0} + -0.09664567351430803 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.015707501892566863)}}",4.0,0,1.404647035648062,,3
+ODE,EPDE,Total_var,0.01,4,0,OK,"0.0027685004336574994 * d^2u/dx0^2{power: 1.0} + 0.039937231405345934 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.06771690017007304 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0011384657679125159)}}",4.0,0,1.413596300040471,119.99039332579407,3
+ODE,EPDE,Inverse,0.01,4,4,OK,"-0.16251604200079864 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + -0.01133942955255593 * d^2u/dx0^2{power: 1.0} + 0.1967742077608055 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.3381209506219144 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0019615255251472325)}}",5.0,0,1.4116837753738465,29.31147497860733,4
+ODE,EPDE,Total_var,0.01,4,1,OK,"0.037790178187426034 * d^2u/dx0^2{power: 1.0} * u{power: 1.0} + 0.07580539887212837 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09275701553383132)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Total_var,0.01,4,3,OK,"0.2485209297175718 * du/dx0{power: 1.0} * u{power: 1.0} + -0.24123134785995984 = u{power: 2.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09829790096591143)}}",5.0,0,1.4142135623730951,,2
+ODE,EPDE,Total_var,0.01,4,4,OK,"-0.0029860689902363774 * d^2u/dx0^2{power: 1.0} + 0.15285986370280108 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0644583608850276)}}",3.0,0,1.4135477801466594,111.24838089885272,2
+KdV,EPDE,Oracle,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Inverse,0.01,4,2,OK,"-0.30629200598980083 * u{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.1120470258950387 * d^2u/dx0^2{power: 1.0} + -0.08834145103042328 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.030775584511484405)}}",4.0,0,1.3891706084872342,3.1287760865820475,3
+ODE,EPDE,Gradient,0.01,4,2,OK,"-0.11616153811650504 * u{power: 1.0} + -0.05663810732828007 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.016706202760215734)}}",3.0,0,1.3348228533954745,,2
+KdV,EPDE,Oracle,0.0,0,2,OK,"-0.7082073790415839 * du/dx1{power: 1.0} + -0.8894044098321138 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.346286974819496,1.0265895859331144,2
+KdV,EPDE,Oracle,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Gaussian_FD,0.01,4,2,OK,"0.12480801111146238 * du/dx0{power: 1.0} + 0.20673294948311377 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04059707652174832)}}",3.0,0,1.407294906573916,,2
+ODE,EPDE,Total_var,0.01,3,3,OK,"-0.0036039920453674835 * d^2u/dx0^2{power: 1.0} + 0.26111352142359795 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02417803787141333)}}",3.0,0,1.413409968780787,92.1759719024068,2
+KdV,EPDE,Oracle,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Oracle,0.0,0,4,OK,"-0.1604638397070404 * d^3u/dx0^3{power: 1.0} + -0.049459751210792706 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.16287187687843704,,2
+KdV,EPDE,Gradient,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Total_var,0.01,4,2,OK,"0.0390044659448437 * d^2u/dx0^2{power: 1.0} + 0.07716452533785562 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008632779552754058)}}",3.0,0,1.4054987814563782,8.575018394297388,2
+KdV,EPDE,Gradient,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gradient,0.0,0,2,OK,"-0.7038925198305698 * du/dx1{power: 1.0} + -0.8920470199304794 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.3465703775080988,1.0269122879123136,2
+KdV,EPDE,Gradient,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gradient,0.0,0,4,OK,"-0.1685728810059584 * d^3u/dx0^3{power: 1.0} + -0.06409842352270008 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.1627717054405681,,2
+KdV,EPDE,Gaussian_FD,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gaussian_FD,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Spectral,0.01,4,2,OK,"0.12462344922309204 * du/dx0{power: 1.0} + -0.13068847766541844 * u{power: 2.0} + -0.0002891150595252257 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02145652099948089)}}",2.0,0,1.332693748772992,,3
+KdV,EPDE,Gaussian_FD,0.0,0,2,OK,"-0.7042508851645889 * du/dx1{power: 1.0} + -0.8946192042249677 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.3465467762682648,1.026885264137172,2
+KdV,EPDE,Gaussian_FD,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+ODE,EPDE,Polynomial,0.01,4,2,OK,"0.012586901248247441 * d^2u/dx0^2{power: 1.0} + 0.02519601920723053 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.004852603939178012)}}",3.0,0,1.4114052339008347,26.410019128368567,2
+KdV,EPDE,Gaussian_FD,0.0,0,4,OK,"-0.17214583581404092 * d^3u/dx0^3{power: 1.0} + -0.08169175116756258 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.16284725821658286,,2
+KdV,EPDE,Polynomial,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.0,0,2,OK,"-0.706796050132798 * du/dx1{power: 1.0} + -0.8898436806139096 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.3463794881781896,1.0266944980964163,2
+KdV,EPDE,Polynomial,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.0,0,4,OK,"-0.18051011081279764 * d^3u/dx0^3{power: 1.0} + -0.07610766604976918 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.16330777566335938,,2
+KdV,EPDE,Spectral,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.0,0,2,OK,"-0.7064746173423082 * du/dx1{power: 1.0} + -0.9477846078587935 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.3464005832073056,1.0267184784810208,2
+KdV,EPDE,Inverse,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.0,0,4,OK,"-0.16073307021645156 * d^3u/dx0^3{power: 1.0} + -0.04960494023574757 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.16286247916491423,,2
+KdV,EPDE,Inverse,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Inverse,0.0,0,2,OK,"-0.08944834458050582 * d^2u/dx0^2{power: 1.0} + -0.0774889882545124 * du/dx0{power: 1.0} + -0.5895593650676167 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",4.0,0,1.2953013423978208,,3
+KdV,EPDE,Inverse,0.0,0,4,OK,"-0.07758466782613219 * du/dx0{power: 1.0} + -0.4302407348986203 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",3.0,0,1.2948085742318116,,2
+KdV,EPDE,Inverse,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Total_var,0.0,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Total_var,0.0,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Total_var,0.0,0,2,OK,"0.059860302778804844 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.27931787495759386 * du/dx0{power: 1.0} + -0.45312028959839945 = d^3u/dx0^3{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00017673650791005373)}}",6.0,0,1.4142135623730951,,3
+KdV,EPDE,Total_var,0.0,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Total_var,0.0,0,4,OK,"-0.7104913902016963 * u{power: 2.0} + -0.11340538399164996 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Oracle,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Oracle,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Oracle,0.005,0,2,OK,"-0.7082073790415839 * du/dx1{power: 1.0} + -0.8894044098321138 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.346286974819496,1.0265895859331144,2
+KdV,EPDE,Oracle,0.005,0,4,OK,"-0.16057658738541228 * d^3u/dx0^3{power: 1.0} + -0.04456252563978563 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",1.0,0,0.16286789050516046,,2
+KdV,EPDE,Oracle,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gradient,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gradient,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gradient,0.005,0,2,OK,"-0.13228180487324034 * du/dx1{power: 1.0} + -0.4779219870585989 = du/dx0{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",1.0,0,0.16615401544286673,0.3045781465812763,2
+KdV,EPDE,Gradient,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gradient,0.005,0,4,OK,"-0.8065501526391203 * u{power: 2.0} + -0.18482818040929666 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gaussian_FD,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gaussian_FD,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gaussian_FD,0.005,0,2,OK,"-0.7038669052797635 * du/dx1{power: 1.0} + -0.9249059457840686 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.3465720648738548,1.0269142210194186,2
+KdV,EPDE,Gaussian_FD,0.005,0,4,OK,"-0.5819679701664106 * d^3u/dx0^3{power: 1.0} + -0.04525604698345062 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",3.0,0,1.3552890462994898,,2
+KdV,EPDE,Gaussian_FD,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.005,0,2,OK,"-0.704778479957882 * du/dx1{power: 1.0} + -0.926182332887076 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.3465120508865822,1.0268455527343605,2
+KdV,EPDE,Polynomial,0.005,0,4,OK,"-0.8192919857835657 * u{power: 2.0} + -0.23565471697795437 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Spectral,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.005,0,2,OK,"-0.7047480602029679 * du/dx1{power: 1.0} + -0.9252594687776116 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",3.0,0,1.3465140523838806,1.0268478400104541,2
+KdV,EPDE,Spectral,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.005,0,4,OK,"-0.8205857798063128 * u{power: 2.0} + -0.2791308937942477 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Inverse,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Inverse,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Inverse,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Inverse,0.005,0,2,OK,"-0.08944838355933593 * d^2u/dx0^2{power: 1.0} + -0.077492275636655 * du/dx0{power: 1.0} + -0.5891754185334082 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.01591668731982077)}}",4.0,0,1.2953013740701427,,3
+KdV,EPDE,Total_var,0.005,0,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Inverse,0.005,0,4,OK,"-0.07758715412625315 * du/dx0{power: 1.0} + -0.43007010563073944 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",3.0,0,1.2948085981831288,,2
+KdV,EPDE,Total_var,0.005,0,2,OK,"0.05927895497063127 * d^2u/dx0^2{power: 1.0} * du/dx0{power: 1.0} + -0.2793725106534693 * du/dx0{power: 1.0} + -0.45100729072365286 = d^3u/dx0^3{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00017673650791005373)}}",6.0,0,1.4142135623730951,,3
+KdV,EPDE,Total_var,0.005,0,1,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Total_var,0.005,0,3,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Total_var,0.005,0,4,OK,"-0.7102252310498575 * u{power: 2.0} + -0.10748490889011383 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06268863714907792)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Oracle,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Oracle,0.005,1,1,OK,"-0.475479286102615 * d^3u/dx0^3{power: 1.0} * du/dx0{power: 1.0} + -0.508446059787196 * u{power: 1.0} + 0.008604883275997354 * du/dx1{power: 1.0} + 0.009632807813078832 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.000273837683409589)}}",5.0,0,1.4133334645284361,21.456355361915367,4
+KdV,EPDE,Oracle,0.005,1,3,OK,"-0.2769360326911783 * u{power: 1.0} * d^3u/dx0^3{power: 1.0} + -0.17414582200119735 * du/dx1{power: 1.0} + -0.48472338432275874 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",2.0,0,0.16292133323758054,0.16976948203202216,3
+KdV,EPDE,Oracle,0.005,1,2,OK,"-0.550955934200384 * du/dx0{power: 1.0} + -0.6832713933938763 = u{power: 1.0} * du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0034655521189492244)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gradient,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Oracle,0.005,1,4,OK,"-1.4982028621539685 * d^3u/dx0^3{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.25030819872909094 * du/dx1{power: 1.0} + 0.29772782549060905 = d^3u/dx0^3{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.2944331414709973,0.9999999999998356,3
+KdV,EPDE,Gradient,0.005,1,1,OK,"0.003897879867303471 * d^3u/dx0^3{power: 1.0} * du/dx0{power: 1.0} + -0.132017012835683 * du/dx1{power: 1.0} + -0.6484708425776022 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.000273837683409589)}}",2.0,0,0.16620617614682634,0.30667952020617817,3
+KdV,EPDE,Gradient,0.005,1,2,OK,"-0.6948247717403648 * du/dx1{power: 1.0} + -1.0511399441923635 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0038685649505140534)}}",3.0,0,1.347171408283094,1.0276098029325738,2
+KdV,EPDE,Gradient,0.005,1,4,OK,"-1.505709583166174 * d^3u/dx0^3{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.2397777520743047 * du/dx1{power: 1.0} + 0.18688063651818326 = d^3u/dx0^3{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.2944331414709973,0.9999999999998356,3
+KdV,EPDE,Gradient,0.005,1,3,OK,"-1.3699999896471937 * du/dx0{power: 1.0} + -0.6401449672276995 = du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",3.0,0,1.3448855883675068,1.0250497676991173,2
+KdV,EPDE,Gaussian_FD,0.005,1,1,OK,"0.0025354617339267554 * d^3u/dx0^3{power: 1.0} * du/dx0{power: 1.0} + -0.12993843611364933 * du/dx1{power: 1.0} + -0.6153626262404538 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.000273837683409589)}}",2.0,0,0.16662911781974069,0.3236720913364584,3
+KdV,EPDE,Gaussian_FD,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gaussian_FD,0.005,1,2,OK,"-0.5416643271376642 * du/dx0{power: 1.0} + -0.6598059831789054 = u{power: 1.0} * du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0034655521189492244)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gaussian_FD,0.005,1,3,OK,"-0.3191663745492725 * u{power: 1.0} * d^3u/dx0^3{power: 1.0} + -0.16288968249303218 * du/dx1{power: 1.0} + -0.513220995366695 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",2.0,0,0.1628022668967967,0.16598237916601477,3
+KdV,EPDE,Gaussian_FD,0.005,1,4,OK,"-1.583955092889762 * d^3u/dx0^3{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.23069109466031856 * du/dx1{power: 1.0} + 0.30042725712774676 = d^3u/dx0^3{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.2944331414709973,0.9999999999998356,3
+KdV,EPDE,Polynomial,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.005,1,1,OK,"0.0031188424030159337 * d^3u/dx0^3{power: 1.0} * du/dx0{power: 1.0} + -0.134140375209225 * du/dx1{power: 1.0} + -0.643042083862998 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.000273837683409589)}}",2.0,0,0.16579887247006275,0.29023136764354324,3
+KdV,EPDE,Polynomial,0.005,1,2,OK,"-0.7048734438605727 * du/dx1{power: 1.0} + -1.0433071424350153 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0038685649505140534)}}",3.0,0,1.3465058031786328,1.026838414224905,2
+KdV,EPDE,Polynomial,0.005,1,3,OK,"-1.3658568622687641 * du/dx0{power: 1.0} + -0.6655696520526028 = du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",3.0,0,1.3447450691464677,1.0249003243321038,2
+KdV,EPDE,Polynomial,0.005,1,4,OK,"-1.4036759145305142 * d^3u/dx0^3{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.248601085965094 * du/dx1{power: 1.0} + 0.30854563327021256 = d^3u/dx0^3{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.2944331414709973,0.9999999999998356,3
+KdV,EPDE,Spectral,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.005,1,1,OK,"0.0008176575928598432 * d^2u/dx0^2{power: 1.0} + -0.13450994192299667 * du/dx1{power: 1.0} + -0.6464828173955495 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.000273837683409589)}}",2.0,0,0.16573250275296672,0.28746445709149276,3
+KdV,EPDE,Spectral,0.005,1,4,OK,"-1.4901202262824893 * d^3u/dx0^3{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.250096830979356 * du/dx1{power: 1.0} + 0.2841029551623264 = d^3u/dx0^3{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.2944331414709973,0.9999999999998356,3
+KdV,EPDE,Spectral,0.005,1,3,OK,"-1.365857666180819 * du/dx0{power: 1.0} + -0.6646238106072907 = du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",3.0,0,1.344745096452994,1.0249003532875656,2
+KdV,EPDE,Spectral,0.005,1,2,OK,"-0.7048768004915682 * du/dx1{power: 1.0} + -1.0492051100494493 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0038685649505140534)}}",3.0,0,1.3465055823595262,1.0268381619562603,2
+KdV,EPDE,Inverse,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Inverse,0.005,1,1,OK,"6.012759088403157 * d^3u/dx0^3{power: 1.0} * du/dx0{power: 1.0} + -0.6972330433452759 * u{power: 2.0} * du/dx0{power: 1.0} + -0.9648350270008922 * d^3u/dx0^3{power: 1.0} + 0.0022346091084065696 * du/dx1{power: 1.0} + 0.04335382913755651 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.000273837683409589)}}",2.0,0,1.7532552518328832,114.92467911958899,5
+KdV,EPDE,Inverse,0.005,1,2,OK,"-0.07759022384944361 * du/dx0{power: 1.0} + -0.05779280928587456 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.17130119269955807)}}",3.0,0,1.2948086277557842,,2
+KdV,EPDE,Inverse,0.005,1,3,OK,"-23.58220733052444 * u{power: 1.0} * du/dx0{power: 1.0} + -0.7726073417354862 = du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",1.0,0,0.20333519985218107,2.8951684570950245,2
+KdV,EPDE,Inverse,0.005,1,4,OK,"0.01949906675011781 * du/dx0{power: 1.0} + 0.007565114415470625 * du/dx1{power: 1.0} + 0.09993990174980044 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.413345707689113,21.75831913995882,3
+KdV,EPDE,Total_var,0.005,1,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Total_var,0.005,1,1,OK,"0.17778620141338267 * du/dx1{power: 1.0} + 0.34693388788257157 = d^3u/dx0^3{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.008553862742370362)}}",3.0,0,1.2944331414709973,0.9999999999998356,2
+KdV,EPDE,Total_var,0.005,1,2,OK,"-0.17694621112055867 * d^3u/dx0^3{power: 1.0} + -0.49421285817194294 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0034655521189492244)}}",3.0,0,1.3940836544138844,,2
+KdV,EPDE,Total_var,0.005,1,3,OK,"-1.2533562112384349 * du/dx0{power: 1.0} + -0.6796943563927549 = du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.02781872718701018)}}",3.0,0,1.3407660546072568,1.0210077400272743,2
+KdV,EPDE,Total_var,0.005,1,4,OK,"0.37527003105022344 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -1.2353927669506388 * du/dx0{power: 1.0} + -0.8517973946656622 = du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.002690256642612875)}}",4.0,0,1.3401011105180645,1.0204158570475514,3
+KdV,EPDE,Oracle,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Oracle,0.005,2,1,OK,"-0.8206623078119328 * u{power: 2.0} + -0.19400537327387068 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0861150190330658)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Oracle,0.005,2,3,OK,"-0.7082073790415839 * du/dx1{power: 1.0} + -0.2340966283885751 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",3.0,0,1.346286974819496,1.0265895859331144,2
+KdV,EPDE,Oracle,0.005,2,4,OK,"-2.987288361785246 * du/dx0{power: 1.0} * u{power: 1.0} + -0.8362805171715446 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",1.0,0,0.22591031732198863,,2
+KdV,EPDE,Gradient,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gradient,0.005,2,1,OK,"-0.6957149915443925 * du/dx1{power: 1.0} + -1.146485439251529 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",3.0,0,1.3471120741399594,1.0275401367334804,2
+KdV,EPDE,Gradient,0.005,2,2,OK,"-0.6957149915443925 * du/dx1{power: 1.0} + -0.44737499344898407 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06149324774444309)}}",3.0,0,1.3471120741399594,1.0275401367334804,2
+KdV,EPDE,Gradient,0.005,2,4,OK,"-2.91033746502243 * du/dx0{power: 1.0} * u{power: 1.0} + -0.4527592084266008 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",1.0,0,0.23142989417402104,,2
+KdV,EPDE,Gaussian_FD,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Gradient,0.005,2,3,OK,"-0.6957149915443925 * du/dx1{power: 1.0} + -0.04614389539418135 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",3.0,0,1.3471120741399594,1.0275401367334804,2
+KdV,EPDE,Gaussian_FD,0.005,2,1,OK,"-0.7808314171724964 * u{power: 2.0} + -0.19123820915009043 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0861150190330658)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gaussian_FD,0.005,2,3,OK,"-0.7041878472638367 * du/dx1{power: 1.0} + -0.22744562451479036 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",3.0,0,1.346550926985386,1.0268900147889857,2
+KdV,EPDE,Gaussian_FD,0.005,2,4,OK,"-2.7841103018418925 * du/dx0{power: 1.0} * u{power: 1.0} + -0.7680674111632116 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",1.0,0,0.241378403203826,,2
+KdV,EPDE,Polynomial,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Polynomial,0.005,2,1,OK,"0.010660693686979139 * d^2u/dx0^2{power: 1.0} + -0.7052865377059879 * du/dx1{power: 1.0} + -1.0761447044012498 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0010543575612697246)}}",4.0,0,1.3464812699463162,1.0268104015091437,3
+KdV,EPDE,Polynomial,0.005,2,3,OK,"-0.7052043469558272 * du/dx1{power: 1.0} + -0.15581712423784383 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",3.0,0,1.3464840392712385,1.026813562126109,2
+KdV,EPDE,Polynomial,0.005,2,4,OK,"-2.6889494804119374 * du/dx0{power: 1.0} * u{power: 1.0} + -0.7335410536981771 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",1.0,0,0.24968041566397495,,2
+KdV,EPDE,Spectral,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Spectral,0.005,2,1,OK,"-0.819823468585401 * u{power: 2.0} + -0.1562651736403704 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0861150190330658)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Spectral,0.005,2,3,OK,"-0.7051436122795537 * du/dx1{power: 1.0} + -0.15819205721918814 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",3.0,0,1.346488033130307,1.0268181209582539,2
+KdV,EPDE,Spectral,0.005,2,4,OK,"-2.9778288141398894 * du/dx0{power: 1.0} * u{power: 1.0} + -0.7313888131740811 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",1.0,0,0.226567802019411,,2
+KdV,EPDE,Inverse,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Inverse,0.005,2,1,OK,"-0.05509425160929573 * u{power: 2.0} + -0.17464318730816464 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0861150190330658)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Inverse,0.005,2,3,OK,"-0.07758469194912865 * du/dx0{power: 1.0} + -0.3155189442257735 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",3.0,0,1.2948085744641924,,2
+KdV,EPDE,Inverse,0.005,2,4,OK,"-0.3279424462236662 * du/dx0{power: 1.0} * u{power: 1.0} + -0.004398478294389852 * du/dx1{power: 1.0} + -0.08924877443067923 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",0.0,1,1.0410371390136206,38.88137090470535,3
+KdV,EPDE,Total_var,0.005,2,0,ERR:IndexError:list index out of range,,,0,,,0
+KdV,EPDE,Oracle,0.005,2,2,OK,"-0.692024093292303 * u{power: 2.0} * du/dx1{power: 1.0} + -0.0010785939898819788 * du/dx1{power: 1.0} + -0.04787536518177019 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0342362164755915)}}",2.0,0,0.23020455440766105,151.4334091701924,3
+KdV,EPDE,Total_var,0.005,2,1,OK,"-0.26479598718190966 * du/dx1{power: 1.0} + -0.04835170961039685 = u{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0861150190330658)}}",1.0,0,0.1874819505826741,0.4008095390467777,2
+KdV,EPDE,Total_var,0.005,2,2,OK,"-0.017081068009884008 * d^3u/dx0^3{power: 1.0} + -0.40083704928938113 * u{power: 2.0} + 0.5940883773511828 * u{power: 2.0} * du/dx1{power: 1.0} + 0.4526551672776038 = d^2u/dx0^2{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.005039623048661374)}}",5.0,0,1.4093214297030912,,4
+KdV,EPDE,Total_var,0.005,2,3,OK,"-0.6866798543308185 * du/dx1{power: 1.0} + -0.2405451927743641 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09618013079561895)}}",3.0,0,1.3477176106235391,1.0282596072315071,2
+KdV,EPDE,Total_var,0.005,2,4,OK,"-0.26020124941442047 * du/dx1{power: 1.0} + -0.00958874195243906 * d^3u/dx0^3{power: 1.0} + -0.05019879881410643 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0004365584205671608)}}",0.0,1,0.1773355010407424,0.388327389153076,3
+KdV,EPDE,Oracle,0.005,3,1,OK,"0.005578425502300689 * du/dx1{power: 1.0} + -0.8206831941722827 * u{power: 2.0} + -0.6234647591337772 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0006117785433577454)}}",4.0,0,1.413718840397542,38.13751742279016,3
+KdV,EPDE,Oracle,0.005,3,0,OK,"-0.7749806988728872 * du/dx0{power: 1.0} * u{power: 1.0} + 1.4429332444527447 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.3711308553368615 = d^3u/dx0^3{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",4.0,0,0.23096091970471877,,3
+KdV,EPDE,Oracle,0.005,3,2,OK,"-0.7082073790415839 * du/dx1{power: 1.0} + -0.6693927647448534 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04286416564913187)}}",3.0,0,1.346286974819496,1.0265895859331144,2
+KdV,EPDE,Oracle,0.005,3,3,OK,"-0.5508832752428975 * du/dx0{power: 1.0} + -0.36068736739704693 = u{power: 1.0} * du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04625355978465539)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gradient,0.005,3,0,OK,"-0.745376204842668 * du/dx0{power: 1.0} * u{power: 1.0} + 1.323004058121743 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.1588486979579228 = d^3u/dx0^3{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",4.0,0,0.23096091970471877,,3
+KdV,EPDE,Gradient,0.005,3,2,OK,"-0.6949380073890382 * du/dx1{power: 1.0} + -0.6473292640990781 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04286416564913187)}}",3.0,0,1.347163857022725,1.0276009268149324,2
+KdV,EPDE,Gradient,0.005,3,3,OK,"-0.5515959871483814 * du/dx0{power: 1.0} + -0.20935216455306496 = u{power: 1.0} * du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04625355978465539)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gradient,0.005,3,4,OK,"-0.14065594986510394 * u{power: 1.0} + -0.07554222086081994 = du/dx1{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12021715386048779)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gradient,0.005,3,1,OK,"-0.14065594986510394 * u{power: 1.0} + -0.053000450941743216 = du/dx1{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gaussian_FD,0.005,3,0,OK,"-0.6912231840240501 * du/dx0{power: 1.0} * u{power: 1.0} + 1.2913223758761856 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.315535611613749 = d^3u/dx0^3{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",4.0,0,0.23096091970471877,,3
+KdV,EPDE,Gaussian_FD,0.005,3,1,OK,"-0.4827939936930256 * u{power: 2.0} + -0.0076793384696312375 = u{power: 1.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Gaussian_FD,0.005,3,2,OK,"-0.7037265239754238 * du/dx1{power: 1.0} + -0.6812859163342411 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04286416564913187)}}",3.0,0,1.3465813135781497,1.0269248191543172,2
+KdV,EPDE,Gaussian_FD,0.005,3,3,OK,"-0.312588802024273 * d^3u/dx0^3{power: 1.0} + -0.012143254500637456 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06333238288501453)}}",1.0,0,0.21261128621762532,,2
+KdV,EPDE,Gaussian_FD,0.005,3,4,OK,"-0.5054158833868503 * u{power: 1.0} + -0.650890749463571 * du/dx0{power: 1.0} * d^3u/dx0^3{power: 1.0} + -0.18882232296608145 = d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.00019545888565891613)}}",6.0,0,1.4142135623730951,,3
+KdV,EPDE,Spectral,0.005,2,2,OK,"-0.13433926471958274 * du/dx1{power: 1.0} + -0.014862458847929043 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0654033937450367)}}",1.0,0,0.16576200799109972,0.2887378925190203,2
+KdV,EPDE,Gaussian_FD,0.005,2,2,OK,"-0.0018519459454571841 * du/dx1{power: 1.0} + -0.6808621773870164 * u{power: 2.0} * du/dx1{power: 1.0} + -0.790854398781171 = u{power: 2.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.009285731517152507)}}",2.0,0,0.22966374349231375,87.7847026603139,3
+KdV,EPDE,Polynomial,0.005,3,0,OK,"-0.6915376616765772 * du/dx0{power: 1.0} * u{power: 1.0} + 1.104612359386984 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.26403715124906457 = d^3u/dx0^3{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",4.0,0,0.23096091970471877,,3
+KdV,EPDE,Polynomial,0.005,2,2,OK,"-0.7052043469558272 * du/dx1{power: 1.0} + -0.4914075121682987 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.06149324774444309)}}",3.0,0,1.3464840392712385,1.026813562126109,2
+KdV,EPDE,Polynomial,0.005,3,2,OK,"-0.7046034052533732 * du/dx1{power: 1.0} + -0.6641052364176757 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04286416564913187)}}",3.0,0,1.3465235712329726,1.0268587206704973,2
+KdV,EPDE,Polynomial,0.005,3,3,OK,"-0.5506665496352225 * du/dx0{power: 1.0} + -0.28841092068410545 = u{power: 1.0} * du/dx1{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04625355978465539)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Polynomial,0.005,3,4,OK,"-0.1417145531323649 * u{power: 1.0} + -0.1186018032343806 = du/dx1{power: 1.0} * du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12021715386048779)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Polynomial,0.005,3,1,OK,"0.5524772628525381 * d^2u/dx0^2{power: 1.0} * du/dx1{power: 1.0} + -0.0023672386187130866 * u{power: 2.0} + -0.0001875276811401331 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0006162093496112198)}}",4.0,0,0.23097272731754256,,3
+KdV,EPDE,Spectral,0.005,3,0,OK,"-0.7734084339666228 * du/dx0{power: 1.0} * u{power: 1.0} + 1.3917122902175965 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + 0.3038766006983279 = d^3u/dx0^3{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",4.0,0,0.23096091970471877,,3
+KdV,EPDE,Spectral,0.005,3,1,OK,"0.5617006513019683 * d^2u/dx0^2{power: 1.0} * du/dx1{power: 1.0} + -0.0024697017508963515 * u{power: 2.0} + -0.0003298682889509147 = du/dx0{power: 1.0} * u{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.0006162093496112198)}}",4.0,0,0.23097377156234236,,3
+KdV,EPDE,Spectral,0.005,3,2,OK,"-0.7046622845727142 * du/dx1{power: 1.0} + -0.6693473620444576 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.04286416564913187)}}",3.0,0,1.3465196965218975,1.026854291089471,2
+KdV,EPDE,Spectral,0.005,3,4,OK,"-0.512976328668783 * u{power: 2.0} + -0.0009670671345774206 = u{power: 1.0} * d^2u/dx0^2{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12021715386048779)}}",5.0,0,1.4142135623730951,,2
+KdV,EPDE,Inverse,0.005,3,0,OK,"-0.019703041876786734 * du/dx0{power: 1.0} * u{power: 1.0} + 0.0771181961630804 * du/dx0{power: 1.0} * d^2u/dx0^2{power: 1.0} + -0.010531103976667396 * d^2u/dx0^2{power: 1.0} + -0.20143667816475302 = d^3u/dx0^3{power: 1.0} * u{power: 2.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.006676746300451545)}}",5.0,0,0.5321537135382955,,4
+KdV,EPDE,Spectral,0.005,3,3,OK,"-0.7046622845727142 * du/dx1{power: 1.0} + -0.11441470993187679 = du/dx0{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.09737877981900785)}}",3.0,0,1.3465196965218975,1.026854291089471,2
+KdV,EPDE,Inverse,0.005,3,1,OK,"-0.07758184483816163 * du/dx0{power: 1.0} + -0.2136736300731036 = d^3u/dx0^3{power: 1.0}
+{'max_terms_number': {'optimizable': False, 'value': 5}, 'max_factors_in_term': {'optimizable': False, 'value': 2}, ('sparsity', 'u'): {'optimizable': True, 'value': np.float64(0.12596000934831472)}}",3.0,0,1.2948085470379869,,2
